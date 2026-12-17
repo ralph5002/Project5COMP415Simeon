@@ -32,5 +32,5 @@ Files Required to Rebuild the Database
 * Homepriceindex.xlsx
 *  The generated database is stored at database/economic_data.db and is embedded into the application.
 
+Forgot to add comments at the end of the project
 
-Project 5 | COMP 415
